@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LessonLogger", "LessonLogger\LessonLogger.csproj", "{520617E8-8CCC-49C5-A76B-E0264FC4C13C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{520617E8-8CCC-49C5-A76B-E0264FC4C13C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{520617E8-8CCC-49C5-A76B-E0264FC4C13C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{520617E8-8CCC-49C5-A76B-E0264FC4C13C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{520617E8-8CCC-49C5-A76B-E0264FC4C13C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7250E500-BB67-4B05-8F0A-C09B1A7B771E}
+	EndGlobalSection
+EndGlobal
